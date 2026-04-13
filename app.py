@@ -174,7 +174,7 @@ with tab_report:
         if fba_auto > 0:
             i1.caption(f"Auto-calculated from SKU sheet: **{fmt(fba_auto)}**")
 
-        fba_val     = i1.number_input("Amazon FBA inventory value (£)", value=round(fba_auto, 2), step=0.01, format="%.2f", key="r_fba")
+        fba_val     = i1.number_input("Amazon FBA inventory value (£)", value=float(round(fba_auto, 2)), step=0.01, format="%.2f", key="r_fba")
         prep_val    = i2.number_input("Stock in prep / 3PL warehouse (£)", value=0.0, step=0.01, format="%.2f", key="r_prep")
         i3, i4 = st.columns(2)
         inv_transit = i3.number_input("Inventory in transit from suppliers (£)", value=0.0, step=0.01, format="%.2f", key="r_transit_inv")
